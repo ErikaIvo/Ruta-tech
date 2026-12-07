@@ -272,7 +272,7 @@ export const PREGUNTAS_TEST = [
     id: 2,
     situacion: 'En una fiesta, alguien te cuenta un problema personal complicado. ¿Qué actitud(es) adoptarías con más de una opción válida?',
     opciones: [
-      { texto: 'Imaginar en voz alta "¿y si armamos algo que lo resuelva?"', area: 'desarrollo' },
+      { texto: 'Imaginar en voz alta ¿y si armamos algo que lo resuelva?', area: 'desarrollo' },
       { texto: 'Preguntar detalles y buscar patrones en su historia para entender la causa', area: 'datos' },
       { texto: 'Ofrecer un paso a paso práctico para que se sienta mejor hoy', area: 'soporte' },
       { texto: 'Advertir con tacto si hay riesgos que no está viendo', area: 'ciber' },
@@ -292,7 +292,7 @@ export const PREGUNTAS_TEST = [
     id: 4,
     situacion: 'Ves una noticia impactante que empieza a circular en tus grupos. ¿Qué harías, si pudieras elegir más de una acción?',
     opciones: [
-      { texto: 'Preguntarte "¿cómo funcionaría por dentro esta app que lo difunde?"', area: 'desarrollo' },
+      { texto: 'Preguntarte ¿cómo funcionaría por dentro esta app que lo difunde?', area: 'desarrollo' },
       { texto: 'Buscar cifras y datos que confirmen o refuten lo que dice', area: 'datos' },
       { texto: 'Explicarle a alguien con palabras simples por qué podría ser falso', area: 'soporte' },
       { texto: 'Identificar quién se beneficia si millones de personas creen esa noticia', area: 'ciber' },
