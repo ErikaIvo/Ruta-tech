@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RutaTech — Tu camino hacia la tecnología</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234F46E5'><path d='M13 2 3 14h7l-1 8 10-12h-7l1-8z'/></svg>" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <a href="#" class="brand" id="brand-home">
+          <span class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </span>
+          <span>
+            <strong class="brand-name">RutaTech</strong>
+            <small class="brand-tag">De lógica pura a proyectos reales</small>
+          </span>
+        </a>
+        <nav class="nav-desktop" id="nav-desktop">
+          <button class="nav-link active" data-section="test">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            Buscador de Camino</button>
+          <button class="nav-link" data-section="rutas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 1 6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
+            Rutas de Aprendizaje</button>
+          <button class="nav-link" data-section="metodo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            Método 3 Fases</button>
+          <button class="nav-link" data-section="descomposicion">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            Divide y Vencerás</button>
+          <button class="nav-link" data-section="proyectos">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+            Proyectos + Mentor IA</button>
+        </nav>
+        <div class="header-actions">
+          <button class="btn-api" id="btn-api">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><circle cx="17.5" cy="8.5" r="3.5"/><line x1="10.3" y1="12.8" x2="15" y2="10"/></svg>
+            API Key (Opcional)
+          </button>
+          <button class="btn-menu" id="btn-menu" aria-label="Abrir menú">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="nav-mobile hidden" id="nav-mobile"></nav>
+    </header>
+
+    <main class="container main">
+      <!-- ===================== TEST VOCACIONAL ===================== -->
+      <section id="section-test" class="section">
+        <div class="section-intro">
+          <h1 class="section-title">Descubre tu camino tech en 5 preguntas</h1>
+          <p class="section-sub">No necesitas saber programar. Responde con base en cómo piensas y actúas en la vida real: RutaTech te dirá qué área encaja contigo y con qué lenguaje empezar.</p>
+        </div>
+        <div id="test-container"></div>
+      </section>
+
+      <!-- ===================== RUTAS ===================== -->
+      <section id="section-rutas" class="section hidden">
+        <div class="area-tabs" id="tabs-rutas"></div>
+        <div id="contenido-rutas"></div>
+      </section>
+
+      <!-- ===================== MÉTODO 3 FASES ===================== -->
+      <section id="section-metodo" class="section hidden">
+        <div class="area-tabs" id="tabs-metodo"></div>
+        <div id="contenido-metodo"></div>
+      </section>
+
+      <!-- ===================== DESCOMPOSICIÓN ===================== -->
+      <section id="section-descomposicion" class="section hidden">
+        <div id="contenido-descomposicion"></div>
+      </section>
+
+      <!-- ===================== PROYECTOS ===================== -->
+      <section id="section-proyectos" class="section hidden">
+        <div class="area-tabs" id="tabs-proyectos"></div>
+        <div id="contenido-proyectos"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">RutaTech</p>
+        <p>Aprende a tu ritmo, con recursos gratuitos y proyectos reales. Hecho para principiantes.</p>
+      </div>
+    </footer>
+
+    <!-- Modal API Key -->
+    <div class="modal-overlay hidden" id="modal-api">
+      <div class="modal">
+        <div class="modal-head">
+          <h3>Mentor IA (opcional)</h3>
+          <button class="modal-close" id="modal-api-close" aria-label="Cerrar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <div class="modal-security">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <p>RutaTech funciona al 100% sin API key gracias al Motor Evaluador Inteligente local. Si quieres evaluaciones con IA real, pega aquí tu clave: se guarda solo en tu navegador y viaja únicamente al proveedor que elijas.</p>
+        </div>
+        <label class="field-label">Proveedor</label>
+        <div class="provider-grid">
+          <button class="provider-btn active" data-provider="openai">OpenAI</button>
+          <button class="provider-btn" data-provider="gemini">Google Gemini</button>
+        </div>
+        <label class="field-label" for="input-apikey">Clave de API</label>
+        <input type="password" id="input-apikey" placeholder="sk-... o AIza..." autocomplete="off" />
+        <div class="modal-actions">
+          <button class="btn btn-ghost" id="btn-api-borrar">Borrar clave</button>
+          <button class="btn btn-primary" id="btn-api-guardar">Guardar</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
