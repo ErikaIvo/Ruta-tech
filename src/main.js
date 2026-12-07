@@ -159,9 +159,9 @@ function renderTest() {
       <p class="q-counter">Pregunta ${t.paso + 1} de ${PREGUNTAS_TEST.length}</p>
       <h3 class="q-text">${esc(preg.situacion)}</h3>
       <p class="q-help">Selecciona al menos 2 opciones que te representen (pueden ser varias).</p>
-      ${preg.opciones.map((op) => {
+      ${preg.opciones.map((op,1) => {
         const activa = seleccionadas.includes(op.texto);
-        return `<button class="opcion ${activa ? 'selected' : ''}" data-texto="${esc(op.texto)}">
+        return `<button class="opcion ${activa ? 'selected' : ''}" data-texto="${i}">
           <span class="opcion-check"></span><span>${esc(op.texto)}</span>
         </button>`;
       }).join('')}
@@ -175,7 +175,8 @@ function renderTest() {
 
   cont.querySelectorAll('.opcion').forEach((b) =>
     b.addEventListener('click', () => {
-      const texto = b.dataset.texto;
+      const indice = Number(b.dataset.index); 
+      const texto = preg.opciones[indice].texto;
       const actuales = state.test.respuestas[preg.id] || [];
       state.test.respuestas[preg.id] = actuales.includes(texto)
         ? actuales.filter((x) => x !== texto)
